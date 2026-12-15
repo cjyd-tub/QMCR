@@ -1,2 +1,0 @@
-numentity: 945
-numrelations: 5
